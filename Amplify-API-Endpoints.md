@@ -12,7 +12,13 @@ EndPoints
  - What you call:
 
 
- - What you get: Returns a JSON object with Campaign information.
+ - What you get: 
+    - Returns a List of JSON object with Campaign information.
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 
 
  - Example Implementation:
