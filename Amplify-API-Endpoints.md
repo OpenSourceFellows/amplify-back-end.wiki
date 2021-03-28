@@ -17,15 +17,15 @@ EndPoints
 
 ```json
 {
-"name": '',
-"title": '',
-"city": '',
-"state":'',
-"mail":'',
-"twitter":'',
-"facebook":'',
-"contactPage": '',
-"photoUrl":'',
+"name": "",
+"title": "",
+"city": "",
+"state":"",
+"mail":"",
+"twitter":",
+"facebook":"",
+"contactPage": "",
+"photoUrl":"",
                     }
 ```
 
