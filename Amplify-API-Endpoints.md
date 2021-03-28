@@ -14,6 +14,21 @@ EndPoints
 
  - What you get: 
     - Returns a List of JSON object with Campaign information.
+
+```json
+{
+"name": '',
+"title": '',
+"city": '',
+"state":'',
+"mail":'',
+"twitter":'',
+"facebook":'',
+"contactPage": '',
+"photoUrl":'',
+                    }
+```
+
 ```json
 {
 	"name_of_org": "M4BL",
