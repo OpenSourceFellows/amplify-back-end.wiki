@@ -3,7 +3,7 @@ EndPoints
 
 ### Representatives
  - What you call: 
- - What you get: Returns a JSON object with Representative information.
+ - What you get: Returns a List of JSON objects with Representative information.
 
 ```json
 {
