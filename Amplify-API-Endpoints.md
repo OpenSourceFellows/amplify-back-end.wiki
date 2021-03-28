@@ -5,6 +5,19 @@ EndPoints
  - What you call: 
  - What you get: Returns a JSON object with Representative information.
 
+```json
+{
+        "name": "",
+        "title": "",
+        "city": "",
+        "state":"",
+        "mail":"",
+        "twitter":"",
+        "facebook":"",
+        "contactPage": "",
+        "photoUrl":"",
+}
+```
 
  - Example Implementation:
 
@@ -17,20 +30,6 @@ EndPoints
 
 ```json
 {
-"name": "",
-"title": "",
-"city": "",
-"state":"",
-"mail":"",
-"twitter":",
-"facebook":"",
-"contactPage": "",
-"photoUrl":"",
-                    }
-```
-
-```json
-{
 	"name_of_org": "M4BL",
 	"name": "The Breathe Act",
 	"cause": "Civic Rights",
@@ -39,8 +38,6 @@ EndPoints
 	"letters_counter": 0
 };
 ```
-
-
 
  - Example Implementation:
 
