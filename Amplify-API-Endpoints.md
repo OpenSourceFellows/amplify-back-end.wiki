@@ -25,7 +25,7 @@ EndPoints
 
 ### Campaigns
  - What you call:
-    - What you call: https://murmuring-headland-63935.herokuapp.com/api/amplify
+    - https://murmuring-headland-63935.herokuapp.com/api/amplify
  - What you get: 
     - Returns a List of JSON object with Campaign information.
 
