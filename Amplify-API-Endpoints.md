@@ -41,5 +41,3 @@ EndPoints
 ```
 
  - Example Implementation:
-
-Zipcode
