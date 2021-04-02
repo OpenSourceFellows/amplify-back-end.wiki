@@ -23,7 +23,7 @@ EndPoints
 
 ### Campaigns
  - What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/amplify/{zip code}}
+    - https://murmuring-headland-63935.herokuapp.com/api/amplify/{zipcode}}
  - What you get: 
     - Returns a List of JSON object with Campaign information.
 
