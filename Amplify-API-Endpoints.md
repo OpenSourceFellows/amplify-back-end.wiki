@@ -2,7 +2,7 @@ EndPoints
 -
 
 ### Representatives
- - https://murmuring-headland-63935.herokuapp.com/api/amplify/{zipcode}}
+ - https://murmuring-headland-63935.herokuapp.com/api/amplify/{zipcode}
  - What you get: Returns a List of JSON objects with Representative information.
 
 ```json
