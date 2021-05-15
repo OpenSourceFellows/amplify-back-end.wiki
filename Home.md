@@ -2,14 +2,11 @@
 
 # Usage
  - Endpoints resources location on Side Bar. Brief details about usage are below.
-  - Amplify:
 
 | Amplify      | `/api/amplify` |
 | ----------- | ----------- |
 | Representatives    |  Returns list of Representatives based on Zip Code parameter  |
 | Campaign   | Returns list of Campaigns     |
-
-- Campaign 
 
 | Campaign      | `/api/campaign` |
 | ----------- | ----------- |
