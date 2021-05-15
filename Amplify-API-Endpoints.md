@@ -42,7 +42,8 @@ EndPoints
 
 
 { 
-       "id": 1, organization: 'M4BL', 
+       "id": 1, 
+       "organization": 'M4BL', 
        "name": 'The Breath Act', 
        "cause": 'Civic Rights', 
        "type": 'Grant', 
