@@ -12,3 +12,8 @@
 | ----------- | ----------- |
 | Individual Campaign    |  Returns a single campaign object based on a parameter  |
 | POST   |   Provides ability to integrate and submit data to database  |
+
+| Letter_Versions      | `/api/letter_versions` |
+| ----------- | ----------- |
+| Individual Letter    |  Returns a single Letter object based on a parameter  |
+| POST   |   Provides ability to integrate and submit data to the letter_versions database  |
