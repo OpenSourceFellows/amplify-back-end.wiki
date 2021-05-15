@@ -8,15 +8,7 @@
 
 ```json
 
-{ 
-       "id": 1, 
-       "organization": "M4BL", 
-       "name": "The Breath Act", 
-       "cause": "Civic Rights", 
-       "type": "Grant", 
-       "page_url": "www.thebreatheact.org", 
-       "letters_sent": 0
-};
+{ id: 1, template_id: 'tmpl_1057bb6f50f81fb ', campaign_id: 1, office_division:'Federal', state: null, county: null, municipality: null }
 
 
 ```
