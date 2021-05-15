@@ -4,14 +4,14 @@
  - Endpoints resources location on Side Bar. Brief details about usage are below.
   - Amplify:
 
-| Amplify      | |
+| Amplify      | `/api/amplify` |
 | ----------- | ----------- |
 | Representatives    |  Returns list of Representatives based on Zip Code parameter  |
 | Campaign   | Returns list of Campaigns     |
 
-- Campaign
+- Campaign 
 
-| Campaign      | |
+| Campaign      | `/api/campaign` |
 | ----------- | ----------- |
-| Individual Campaign    |  Returns list of Representatives based on campaign parameter  |
-| POST   | Returns list of Campaigns     |
+| Individual Campaign    |  Returns a single campaign object based on a parameter  |
+| POST   |   Provides ability to integrate and submit data to database  |
