@@ -8,3 +8,10 @@
 | ----------- | ----------- |
 | Representatives    |  Returns list of Representatives based on Zip Code parameter  |
 | Campaign   | Returns list of Campaigns     |
+
+- Campaign
+
+| Campaign      | |
+| ----------- | ----------- |
+| Individual Campaign    |  Returns list of Representatives based on campaign parameter  |
+| POST   | Returns list of Campaigns     |
