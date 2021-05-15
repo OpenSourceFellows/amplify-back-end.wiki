@@ -30,16 +30,6 @@ EndPoints
     - Returns a List of JSON object with Campaign information.
 
 ```json
-{
-	"id": 1,
-        "name_of_org": "M4BL",
-	"name": "The Breathe Act",
-	"cause": "Civic Rights",
-	"type": "Grant",
-	"page_url": "www.thebreatheact.org",
-	"letters_counter": 0
-};
-
 
 { 
        "id": 1, 
