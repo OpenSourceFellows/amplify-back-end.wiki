@@ -1,6 +1,7 @@
 ### Campaigns
- - GET:
- - What you call:
+**GET:**
+ 
+- What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/campaign{id}
  - What you get: 
     - Returns a JSON object with information for a single Campaign.
@@ -22,8 +23,9 @@
 
  - Example Implementation:
 
- - POST:
- - What you call:
+ **POST:**
+ 
+- What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/campaign{id}
  - What you get: 
     - Returns a JSON object with information for a single Campaign.
