@@ -23,5 +23,5 @@ This is the letters uploaded in Lob per campaign
 This is the table for volunteer users: 
 | Volunteers    | `/api/volunteers` |
 | ----------- | ----------- |
-| Individual Letter    |  Returns a single Letter object based on a parameter  |
-| POST   |   Provides ability to integrate and submit data to the letter_versions database  |
+| Individual volunteer   |  End user that sends campaign letters by name and address |
+| POST   |   Record letters sent by template_id  |
