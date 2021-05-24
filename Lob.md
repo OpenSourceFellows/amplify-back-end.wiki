@@ -10,8 +10,6 @@
 
 [
 {"id":1,"template_id":"tmpl_1057bb6f50f81fb ","campaign_id":1,"office_division":"Federal","state":null,"county":null,"municipality":null},
-{"id":2,"template_id":"tmpl_1057bb6j23k81fg","campaign_id":1,"office_division":"State","state":"California","county":null,"municipality":null},
-{"id":3,"template_id":"tmpl_1057bb322qwj2f","campaign_id":1,"office_division":"County","state":"California","county":null,"municipality":null}
 ]
 
 
