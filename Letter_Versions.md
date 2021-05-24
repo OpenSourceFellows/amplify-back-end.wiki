@@ -4,7 +4,7 @@
 - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/Letter_Versions/{campaign_id}
  - What you get: 
-    - Returns a JSON object with information for a single Letter_Versions using a template_id as a search key
+    - Returns a JSON object with information for a single Letter_Versions using a `campaign_id` as a search key
 
 ```json
 
