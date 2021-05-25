@@ -2,9 +2,9 @@
 **GET:**
  
 - What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/Letter_Versions/{campaign_id}
+    - https://murmuring-headland-63935.herokuapp.com/api/Letter_Versions/{campaignid}
  - What you get: 
-    - Returns a list of JSON object with information about letter versions using a `campaign_id` as a search key
+    - Returns a list of JSON object with information about letter versions using a `campaignid` as a search key
 
 ```json
 
