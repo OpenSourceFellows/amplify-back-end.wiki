@@ -9,7 +9,7 @@
 ```json
 
 [
-{"id":1,"template_id":"tmpl_1057bb6f50f81fb ","campaign_id":1,"office_division":"Federal","state":null,"county":null,"municipality":null},
+{"id":1,"template_id":"tmpl_1057bb6f50f81fb ","campaignid":1,"office_division":"Federal","state":null,"county":null,"municipality":null},
 ]
 
 
