@@ -4,7 +4,7 @@
 - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/lob/{template_id}
  - What you get: 
-    - Returns a single JSON object with letter information using a `template_id` as a search key using the Lob API
+    - Returns a single JSON object from the Lob API with letter information using a `template_id` as a search key
 
 ```json
 
