@@ -5,12 +5,34 @@
     - https://murmuring-headland-63935.herokuapp.com/api/lob/{template_id}
  - What you get: 
     - Returns a single JSON object from the Lob API with letter information using a `template_id` as a search key
+    - Please note that publish version should be used as multiple letter versions are returned.
 
 ```json
-
-[
-{"id":1,"template_id":"tmpl_1057bb6f50f81fb ","campaignid":1,"office_division":"Federal","state":null,"county":null,"municipality":null},
-]
-
+{
+  "id": "tmpl_c94e83ca2cd5121",
+  "description": "Test Template",
+  "versions": [
+    {
+      "id": "vrsn_362184d96d9b0c9",
+      "description": "Test Template",
+      "html": "<html>HTML for {{name}}</html>",
+      "date_created": "2017-11-07T22:56:10.962Z",
+      "date_modified": "2017-11-07T22:56:10.962Z",
+      "object": "version"
+    }
+  ],
+  "published_version": {
+    "id": "vrsn_362184d96d9b0c9",
+    "description": "Test Template",
+    "html": "<html>HTML for {{name}}</html>",
+    "date_created": "2017-11-07T22:56:10.962Z",
+    "date_modified": "2017-11-07T22:56:10.962Z",
+    "object": "version"
+  },
+  "metadata": {},
+  "date_created": "2017-11-07T22:56:10.962Z",
+  "date_modified": "2017-11-07T22:56:10.962Z",
+  "object": "template"
+}
 
 ```
