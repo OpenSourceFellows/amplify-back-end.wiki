@@ -26,7 +26,7 @@
  **POST:**
  
 - What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/campaign
+    - https://murmuring-headland-63935.herokuapp.com/api/campaigns
  - What you get: 
     - Returns a Array of JSON object with information for each campaign.
 
