@@ -23,7 +23,7 @@ EndPoints
 
  - Example Implementation:
 
-### Campaigns
+### Campaigns - Deprecated refer to [Campaign Endpoint](https://github.com/Ally-Guide/amplify-back-end/wiki/Campaign-API-Endpoints)
  - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/amplify
  - What you get: 
