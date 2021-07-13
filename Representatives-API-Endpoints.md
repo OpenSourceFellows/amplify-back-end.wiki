@@ -5,7 +5,7 @@ EndPoints
  - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/representatives/{zipcode}
  - What you get: 
-    - Returns a List of JSON objects with Representative information.
+    - Returns a List of JSON objects with Representative information based on zip code.
 
 ```json
 {
