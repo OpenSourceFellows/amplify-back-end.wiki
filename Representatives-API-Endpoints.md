@@ -3,7 +3,7 @@ EndPoints
 
 ### Representatives
  - What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/amplify/{zipcode}
+    - https://murmuring-headland-63935.herokuapp.com/api/representatives/{zipcode}
  - What you get: 
     - Returns a List of JSON objects with Representative information.
 
