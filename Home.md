@@ -3,7 +3,7 @@
 # Usage
  - Endpoints resources location on Side Bar. Brief details about usage are below.
 
-| Amplify      | `/api/amplify` |
+| Representatives      | `/api/representatives` |
 | ----------- | ----------- |
 | Representatives    |  Returns list of Representatives based on Zip Code parameter  |
 
