@@ -11,7 +11,7 @@
 | Campaign      | `/api/campaign` |
 | ----------- | ----------- |
 | Individual Campaign    |  Returns a single campaign object based on a parameter  |
-| Campaign   | Returns list of Campaigns     |
+| Campaigns   | Returns list of Campaigns     |
 | POST   |   Provides ability to integrate and submit data to database  |
 
 This is the letters uploaded in Lob per campaign 
