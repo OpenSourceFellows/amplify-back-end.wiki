@@ -2,7 +2,7 @@
 **GET:**
  
 - What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/lob/{template_id}
+    - https://murmuring-headland-63935.herokuapp.com/api/lob/templates/{template_id}
  - What you get: 
     - Returns a single JSON object from the Lob API with letter information using a `template_id` as a search key
     - Please note that publish version should be used as multiple letter versions are returned.
