@@ -6,11 +6,12 @@
 | Amplify      | `/api/amplify` |
 | ----------- | ----------- |
 | Representatives    |  Returns list of Representatives based on Zip Code parameter  |
-| Campaign   | Returns list of Campaigns     |
+
 
 | Campaign      | `/api/campaign` |
 | ----------- | ----------- |
 | Individual Campaign    |  Returns a single campaign object based on a parameter  |
+| Campaign   | Returns list of Campaigns     |
 | POST   |   Provides ability to integrate and submit data to database  |
 
 This is the letters uploaded in Lob per campaign 
