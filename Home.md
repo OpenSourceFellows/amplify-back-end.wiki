@@ -14,6 +14,11 @@
 | Campaigns   | Returns list of Campaigns     |
 | POST   |   Provides ability to integrate and submit data to database  |
 
+| Lob      | `/api/lob` |
+| ----------- | ----------- |
+| Individual Template    |  Returns a single campaign object based on a parameter  |
+| POST   |   Address Verification via Lob  |
+
 This is the letters uploaded in Lob per campaign 
 | Letter_Versions      | `/api/letter_versions` |
 | ----------- | ----------- |
