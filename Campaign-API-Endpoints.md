@@ -23,7 +23,7 @@
 
  - Example Implementation:
 
- **POST:**
+ **GET:**
  
 - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/campaigns
