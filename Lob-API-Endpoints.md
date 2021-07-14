@@ -41,5 +41,5 @@
 - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/lob/addressVerification
  - What you get: 
-    - Status 200 for successful address verification
+    - Status 200 for successful address verification with potential `warning` and a `revisedAddress` object
     - Status 400 Error with error message
