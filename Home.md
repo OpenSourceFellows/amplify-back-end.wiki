@@ -1,4 +1,4 @@
-# Documentation for the Back End Resources for Ally Guide.
+# Documentation for the Back End Resources for Amplify.
 
 ## Usage
 
