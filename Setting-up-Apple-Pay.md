@@ -4,7 +4,7 @@ For setting up the UI follow all the steps on page https://stripe.com/docs/strip
 3. rendering the ApplePay Button.
 
 
-Additional notes:
+## **Additional notes:**
 For step 4:
 Call the `/create-payment-intent` API endpoint with the user's `donationAmount` and get the `clientSecret` back.
 
