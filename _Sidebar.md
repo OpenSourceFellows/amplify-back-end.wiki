@@ -7,6 +7,5 @@
   * [Representatives API](Representatives-API-Endpoints)
 * [Setting up Apple Pay](Setting-up-Apple-Pay)
 * [Testing the Stripe API](Stripe-API-Endpoint)
-* [Editing this Sidebar](Editing-the-Sidebar)
 
 
