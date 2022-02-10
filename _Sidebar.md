@@ -1,5 +1,5 @@
 * [Home](home)
-* [Amplify API Reference](Amplify-API-Reference)
+* [Amplify API Quick Reference](Amplify-API-Reference)
   * [Campaigns API](Campaigns-API-Endpoints)
   * [Create Letter API](Create-Letter-endpoint)
   * [Letter Versions API](Letter_Versions-API-Endpoints)
