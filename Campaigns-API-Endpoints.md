@@ -1,48 +1,68 @@
-### Campaigns
-**GET:**
+# Campaigns API
+
+## Accessing a specific campaign
+
+### GET
  
-- What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/campaigns/{id}
- - What you get: 
-    - Returns a JSON object with information for a single Campaign.
+#### Syntax
+
+`https://murmuring-headland-63935.herokuapp.com/api/campaigns/{CampaignID}`
+
+#### Returns
+
+A JSON object with information for a single, specific campaign.
+
+Example return object:
 
 ```json
-
-{ 
-       "id": 1, 
-       "organization": "M4BL", 
-       "name": "The Breath Act", 
-       "cause": "Civic Rights", 
-       "type": "Grant", 
-       "page_url": "www.thebreatheact.org", 
-       "letters_sent": 0}
-};
-
-
+{
+  "campaign": {
+    "id": 1,
+    "organization": "M4BL",
+    "name": "The Breath Act",
+    "cause": "Civic Rights",
+    "type": "Grant",
+    "page_url": "www.thebreatheact.org",
+    "letters_sent": 0
+  }
+}
 ```
 
- - Example Implementation:
+## Accessing all campaigns
 
- **GET:**
+### GET
  
-- What you call:
-    - https://murmuring-headland-63935.herokuapp.com/api/campaigns
- - What you get: 
-    - Returns a Array of JSON object with information for each campaign.
+#### Syntax
+
+`https://murmuring-headland-63935.herokuapp.com/api/campaigns`
+
+#### Returns
+
+An array of JSON objects with information for each campaign in the `campaigns` [table](https://github.com/ProgramEquity/amplify-front-end/wiki/Data-Structures).
+
+Example return object:
 
 ```json
-
-{ 
-       "id": 1, 
-       "organization": "M4BL", 
-       "name": "The Breath Act", 
-       "cause": "Civic Rights", 
-       "type": "Grant", 
-       "page_url": "www.thebreatheact.org", 
-       "letters_sent": 0}
-};
-
-
+{
+  "Campaigns": [
+    {
+      "id": 1,
+      "organization": "M4BL",
+      "name": "The Breath Act",
+      "cause": "Civic Rights",
+      "type": "Grant",
+      "page_url": "www.thebreatheact.org",
+      "letters_sent": 0
+    },
+    {
+      "id": 2,
+      "organization": "AAAJ",
+      "name": "AAAJ",
+      "cause": "Education",
+      "type": "Accelerator",
+      "page_url": "www.aaaj.org",
+      "letters_sent": 0
+    }
+  ]
+}
 ```
-
- - Example Implementation:
