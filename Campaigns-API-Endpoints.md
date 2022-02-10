@@ -1,3 +1,5 @@
+These APIs access information in the `campaigns` [table](https://github.com/ProgramEquity/amplify-front-end/wiki/Data-Structures#campaigns-table).
+
 ## Accessing a specific campaign
 
 ### GET
@@ -8,7 +10,7 @@
 
 #### Returns
 
-A JSON object with information for a single, specific campaign.
+A JSON object with information for a single, specific campaign identified by `id`.
 
 Example return object:
 
