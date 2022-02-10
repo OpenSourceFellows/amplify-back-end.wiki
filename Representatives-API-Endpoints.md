@@ -33,8 +33,8 @@ Example _partial_ return object for zip code `98052`:
 ## Troubleshooting errors
 
 * The zip code must be in either the 5-digit Zip format (`99999`) or 9-digits Zip+4 format (`99999-9999`).
-* If the format is correct, but the value is not a valid zip code (such as `99999`), it will fail with a `500 Internal Server Error`. The error text says: `{"error":"Whoops"}`
-* If the format is incorrect (such as `dog`), it will fail with a `400 Bad Request` error. The error text says: `{"error":"Invalid zip code format, valid examples are 84054-6013 or 84054. The zip code used was dog"}`
+* If the zip code format is correct, but the value is not a valid zip code (such as `99999`), it will fail with a `500 Internal Server Error`. The error text says: `{"error":"Whoops"}`
+* If the zip code format is incorrect (such as `dog`), it will fail with a `400 Bad Request` error. The error text says: `{"error":"Invalid zip code format, valid examples are 84054-6013 or 84054. The zip code used was dog"}`
 * This API leverages the Google [Civic Information API](https://developers.google.com/civic-information). This API is free, but it has quotas of 25,000 requests per day, 2500 requests per 100 seconds, and 100 requests per 100 seconds per user. Exceeding these limits may result in a `429 Too Many Requests` error.
 * This API does not return the President and Vice President. It also does not return every possible field retrieved by the 
 Civic Information API. This is deliberate, and not an error.
