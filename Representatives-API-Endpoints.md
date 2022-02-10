@@ -4,6 +4,7 @@ EndPoints
 ### Representatives
  - What you call:
     - https://murmuring-headland-63935.herokuapp.com/api/representatives/{zipcode}
+    - Examples of zipcode would be 92107-1234, or 92107. 
  - What you get: 
     - Returns a List of JSON objects with Representative information based on zip code.
 
