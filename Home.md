@@ -16,6 +16,10 @@ Endpoints to retrieve internal information about campaigns being supported by Pr
 | `GET /api/campaigns/:id` | Returns a single campaign object based on `id` path parameter. |
 |:warning: **NOT YET IMPLEMENTED!**<br /> `POST /api/campaigns` | Provides ability to integrate and submit data to the `campaigns` database table.|
 
+### Create Letter
+
+[Full API Reference](Create-Letter-endpoint)
+
 ### Letter Versions
 
 [Full API Reference](Letter_Versions-API-Endpoints)
