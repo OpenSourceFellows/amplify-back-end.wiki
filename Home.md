@@ -14,34 +14,34 @@ Endpoints to retrieve internal information about campaigns being supported by Pr
 |---|---|
 | `GET /api/campaigns` | Returns list of Campaigns |
 | `GET /api/campaigns/:id` | Returns a single campaign object based on `id` path parameter. |
-|:warning: **NOT YET IMPLEMENTED!** :warning:<br /> `POST /api/campaigns` | Provides ability to integrate and submit data to the `campaigns` database table.|
+|:warning: **NOT YET IMPLEMENTED!**<br /> `POST /api/campaigns` | Provides ability to integrate and submit data to the `campaigns` database table.|
 
 ### Letter Versions
 
-[API Reference](Letter_Versions-API-Endpoints)
+[Full API Reference](Letter_Versions-API-Endpoints)
 
 Endpoints related to the letters uploaded per campaign into Lob.
 
 | Query | Result |
 |---|---|
 | `GET /api/letter_versions/:campaignId` | Provides ability to retrieve data from `letter_versions` database based on the associated `campaignId` path parameter. For example, `display_letter` uses it to return a Lob HTML object. |
-| `GET /api/letter_versions/???` | Returns a single Letter object based on some parameter.<br />:warning: **NOT YET IMPLEMENTED!** :warning: |
-| `POST /api/letter_versions/???` | Provides ability to integrate and submit data to the `letter_versions` database table.<br />:warning: **NOT YET IMPLEMENTED!** :warning: |
+| :warning: **NOT YET IMPLEMENTED!** <br /> `GET /api/letter_versions/???` | Returns a single Letter object based on some parameter.|
+| :warning: **NOT YET IMPLEMENTED!**<br />`POST /api/letter_versions/???` | Provides ability to integrate and submit data to the `letter_versions` database table. |
 
 ### Lob
 
-[API Reference](Lob-API-Endpoints)
+[Full API Reference](Lob-API-Endpoints)
 
-Endpoints to validate constituent/volunteer residential addresses and send physical letters/postcards via the Lob API.
+Endpoints to validate constituent/volunteer residential addresses and send physical mailings via the Lob API.
 
 | Query | Result |
 |---|---|
-| `GET /api/lob/templates/:templateId` | Returns a single Letter Template object for a campaign based on `templateId` path parameter.<br />:warning: **Deprecated former URL:** `GET /api/lob/:templateId` :warning: |
+| `GET /api/lob/templates/:templateId` | Returns a single Letter Template object for a campaign based on `templateId` path parameter.<br />:warning: The previous syntax (`GET /api/lob/:templateId`) has been **deprecated** and is no longer valid.|
 | `POST /api/lob/addressVerification` | Verifies if a single Address object is considered a valid, deliverable, residential address within the United Status.<br />Expected `POST` body example:<br />```{"line1":"123 Street Name","line2":null,"city":"SomeCity","state":"CA","zip":"12345-6789"}``` |
 
 ### Representatives
 
-[API Reference](Representatives-API-Endpoints)
+[Full API Reference](Representatives-API-Endpoints)
 
 Endpoints to retrieve public information about government representatives via the Google Civic API.
 
@@ -51,11 +51,11 @@ Endpoints to retrieve public information about government representatives via th
 
 ### Volunteers
 
-[API Reference](Volunteers-API-Endpoints)
+[Full API Reference](Volunteers-API-Endpoints)
 
 Endpoints related to constituents/volunteers.
 
 | Query | Result |
 |---|---|
-| `GET /api/volunteers/:volunteerId` | Returns a single Volunteer object based on the `volunteerId` path parameter.<br />:warning: **NOT YET IMPLEMENTED!** :warning: |
-| `POST /api/volunteers/???` | Provides ability to integrate and submit data to the `volunteers` database table.<br />:warning: **NOT YET IMPLEMENTED!** :warning: |
+| :warning: **NOT YET IMPLEMENTED!**<br />`GET /api/volunteers/:volunteerId` | Returns a single Volunteer object based on the `volunteerId` path parameter.|
+| :warning: **NOT YET IMPLEMENTED!**<br />`POST /api/volunteers/???` | Provides ability to integrate and submit data to the `volunteers` database table. |
