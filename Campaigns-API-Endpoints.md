@@ -1,5 +1,3 @@
-# Campaigns API
-
 ## Accessing a specific campaign
 
 ### GET
