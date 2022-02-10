@@ -2,6 +2,9 @@
 
 ## [API Reference and Usage](Amplify-API-Reference)
 
-## [Setting up Apple Pay](Setting-up-Apple-Pay)
+Detailed Amplify API and Lob API integration reference. 
 
-## [Testing the Stripe API](Stripe-API-Enpoint)
+## Stripe API integration reference
+
+[Setting up the Payment Request button](Setting-up-Apple-Pay)
+[Testing the Stripe API](Stripe-API-Endpoint)
