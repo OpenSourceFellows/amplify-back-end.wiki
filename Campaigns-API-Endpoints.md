@@ -71,7 +71,7 @@ Example return object:
 }
 ```
 
-## Add campaign data
+## Adding data to a campaign
 
 :warning: **NOT YET IMPLEMENTED!** :warning:
 
