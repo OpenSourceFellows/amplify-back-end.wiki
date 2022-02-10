@@ -6,7 +6,9 @@ These APIs access information in the `campaigns` [table](https://github.com/Prog
  
 #### Syntax
 
-`https://murmuring-headland-63935.herokuapp.com/api/campaigns/{CampaignID}`
+`/api/campaigns/:campaignId` 
+
+Example query: `https://murmuring-headland-63935.herokuapp.com/api/campaigns/4`
 
 #### Returns
 
@@ -34,7 +36,9 @@ Example return object:
  
 #### Syntax
 
-`https://murmuring-headland-63935.herokuapp.com/api/campaigns`
+`GET /api/campaigns` 
+
+Example query: `https://murmuring-headland-63935.herokuapp.com/api/campaigns`
 
 #### Returns
 
@@ -66,3 +70,13 @@ Example return object:
   ]
 }
 ```
+
+## Add campaign data
+
+:warning: **NOT YET IMPLEMENTED!** :warning:
+
+### POST
+
+#### Syntax
+
+`POST /api/campaigns`
