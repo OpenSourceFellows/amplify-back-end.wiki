@@ -19,13 +19,7 @@ Endpoints to retrieve public information about government representatives via th
 
 [API Reference](Campaigns-API-Endpoints)
 
-Endpoints to retrieve (and create) internal information about campaigns being supported by ProgramEquity.
-
-| HTTP Verb and API URL | Description |
-|---|---|
-| `GET /api/campaigns` | Returns list of Campaigns |
-| `GET /api/campaigns/:campaignId` | Returns a single campaign object based on `campaignId` path parameter. |
-| `POST /api/campaigns` | Provides ability to integrate and submit data to the `campaigns` database table.<br />:warning: **NOT YET IMPLEMENTED!** :warning: |
+Endpoints to retrieve internal information about campaigns being supported by ProgramEquity. Future implementation will add the capacity to add data to the `campaigns` table.
 
 ### Lob
 
