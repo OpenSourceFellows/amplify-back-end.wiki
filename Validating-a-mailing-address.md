@@ -1,4 +1,4 @@
-This API integrates with the Lob [Letters API](https://docs.lob.com/#tag/Letters). Amplify does not store this data.
+This API integrates with the Lob [US Verification API](https://docs.lob.com/#operation/us_verification). Amplify does not store this data.
 
 ## Verify a mailing address
 
