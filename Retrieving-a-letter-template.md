@@ -1,4 +1,4 @@
-This API integrates with the Lob [Letters API](https://docs.lob.com/#tag/Letters). Amplify does not store this data.
+This API integrates with the Lob [Templates API](https://docs.lob.com/#operation/template_retrieve). Amplify does not store this data.
 
 ## Access a single letter template
 
