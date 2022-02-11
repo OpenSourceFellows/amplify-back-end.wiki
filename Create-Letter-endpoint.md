@@ -1,4 +1,4 @@
-Create a new letter. The data provided slots into a letter template. Amplify does not store this information; this API leverages the Lob [createLetter API](https://docs.lob.com/#operation/letter_create)
+Create a new letter and specify a letter template. Amplify does not store this information; this API leverages the Lob [createLetter API](https://docs.lob.com/#operation/letter_create)
 
 ### POST
 
