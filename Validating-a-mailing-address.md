@@ -1,4 +1,4 @@
-This API integrates with the Lob [US Verification API](https://docs.lob.com/#operation/us_verification). Amplify does not store this data.
+Validate an address to ensure that mailings will arrive. Amplify does not store this information; this API integrates with the Lob [US Verification API](https://docs.lob.com/#operation/us_verification).
 
 ## Verify a mailing address
 
