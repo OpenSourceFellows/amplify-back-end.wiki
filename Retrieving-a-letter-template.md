@@ -1,4 +1,4 @@
-This API integrates with the Lob [Templates API](https://docs.lob.com/#operation/template_retrieve). Amplify does not store this data.
+Retrieve a letter template used to create letters for a campaign. Amplify does not store this information; this API integrates with the Lob [Templates API](https://docs.lob.com/#operation/template_retrieve).
 
 ## Access a single letter template
 
