@@ -11,8 +11,8 @@ Request body parameters
 |Name|Type|Description|
 |---|---|---|
 |description|string|A description that uniquely identifies this letter. Must be no longer than 255 characters.|
-|to|object|parameters below|
-|from|object|parameters below|
+|to|object|_parameters below_|
+|from|object|_parameters below_|
 |template_id|string|The Lob `template_id` created for this letter.|
 |charge|<sup>*</sup> |Pass in the charge that was created by the user|
 
