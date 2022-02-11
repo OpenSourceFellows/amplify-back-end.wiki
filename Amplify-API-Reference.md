@@ -34,11 +34,12 @@ Endpoints related to the letters uploaded per campaign into Lob.
 [Full API Reference](Lob-API-Endpoints)
 
 Endpoints to validate constituent/volunteer residential addresses and send physical mailings via the Lob API.
+:warning: The previous syntax (`GET /api/lob/:templateId`) has been **deprecated** and is no longer valid.
 
 | Query | Result |
 |---|---|
-| `GET /api/lob/templates/:templateId` | Returns a single Letter Template object for a campaign based on `templateId` path parameter.<br />:warning: The previous syntax (`GET /api/lob/:templateId`) has been **deprecated** and is no longer valid.|
-| `POST /api/lob/addressVerification` | Verifies if a single Address object is considered a valid, deliverable, residential address within the United Status.<br />Expected `POST` body example:<br />```{"line1":"123 Street Name","line2":null,"city":"SomeCity","state":"CA","zip":"12345-6789"}``` |
+| `GET /api/lob/templates/:templateId` | Returns a single Letter Template object for a campaign based on `templateId` path parameter.|
+| `POST /api/lob/addressVerification` | Verifies if a single Address object is considered a valid, deliverable, residential address within the United Status. |
 
 ### Representatives
 
@@ -52,9 +53,7 @@ Endpoints to retrieve public information about government representatives via th
 
 ### Volunteers
 
-[Full API Reference](Volunteers-API-Endpoints)
-
-Endpoints related to constituents/volunteers.
+:warning: **NOT YET IMPLEMENTED!** Endpoints related to constituents/volunteers.
 
 | Query | Result |
 |---|---|
