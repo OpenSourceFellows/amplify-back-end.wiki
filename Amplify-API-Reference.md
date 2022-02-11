@@ -1,6 +1,17 @@
 
 Brief summary of each API's endpoints. For details, click the `Full API reference` links on this page or in the sidebar.
 
+### Address Verification 
+
+[Full API Reference](Validating-a-mailing-address)
+
+Endpoints to validate constituent/volunteer residential addresses and send physical mailings via the Lob API.
+:warning: The previous syntax (`GET /api/lob/:templateId`) has been **deprecated** and is no longer valid.
+
+| Query | Result |
+|---|---|
+| `POST /api/lob/addressVerification` | Verifies if a single Address object is considered a valid, deliverable, residential address within the United Status. |
+
 ### Campaigns
 
 [Full API Reference](Campaigns-API-Endpoints)
@@ -14,6 +25,8 @@ Endpoints to retrieve internal information about campaigns being supported by Pr
 |:warning: **NOT YET IMPLEMENTED!**<br /> `POST /api/campaigns` | Provides ability to integrate and submit data to the `campaigns` database table.|
 
 ### Create Letter
+
+Create a new letter and specify a letter template.
 
 [Full API Reference](Create-Letter-endpoint)
 
@@ -29,17 +42,17 @@ Endpoints related to the letters uploaded per campaign into Lob.
 | :warning: **NOT YET IMPLEMENTED!** <br /> `GET /api/letter_versions/???` | Returns a single Letter object based on some parameter.|
 | :warning: **NOT YET IMPLEMENTED!**<br />`POST /api/letter_versions/???` | Provides ability to integrate and submit data to the `letter_versions` database table. |
 
-### Lob
+### Letter templates
 
-[Full API Reference](Lob-API-Endpoints)
+[Full API Reference](Retrieving-a-letter-template)
 
-Endpoints to validate constituent/volunteer residential addresses and send physical mailings via the Lob API.
+Accessing a letter template used in a campaign.
+
 :warning: The previous syntax (`GET /api/lob/:templateId`) has been **deprecated** and is no longer valid.
 
 | Query | Result |
 |---|---|
 | `GET /api/lob/templates/:templateId` | Returns a single Letter Template object for a campaign based on `templateId` path parameter.|
-| `POST /api/lob/addressVerification` | Verifies if a single Address object is considered a valid, deliverable, residential address within the United Status. |
 
 ### Representatives
 
